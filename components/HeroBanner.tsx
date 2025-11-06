@@ -50,42 +50,43 @@ export default function HeroBanner() {
             initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.3 }}
-            className="text-5xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-6 drop-shadow-2xl"
+            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-display font-bold text-white mb-4 md:mb-6 drop-shadow-2xl leading-tight"
             style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.5), 0 0 20px rgba(0,0,0,0.3)' }}
           >
             Transformă-te prin{' '}
-            <span className="text-orange-accent block mt-2 drop-shadow-lg" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.5)' }}>Pilates</span>
+            <span className="text-orange-accent block mt-1 md:mt-2 drop-shadow-lg" style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.5)' }}>Pilates</span>
           </motion.h1>
           <motion.p
             initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.3, delay: 0.1 }}
-            className="text-xl md:text-2xl text-white mb-10 max-w-3xl mx-auto leading-relaxed font-medium"
+            className="text-base sm:text-lg md:text-xl lg:text-2xl text-white mb-6 md:mb-10 max-w-3xl mx-auto leading-relaxed font-medium px-2"
             style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.6), 0 0 15px rgba(0,0,0,0.4)' }}
           >
-            Descoperă studio-ul premium de pilates în Popești-Leordeni.
-            Antrenament profesional, mediu elegant, rezultate remarcabile.
+            Studio premium de pilates în <span className="font-semibold text-orange-accent">Popești-Leordeni</span>.
+            <br className="hidden sm:block" />
+            <span className="text-white/95">Antrenament profesional • Mediu elegant • Rezultate remarcabile</span>
           </motion.p>
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="flex flex-col sm:flex-row gap-4 justify-center items-center"
+            className="flex flex-row gap-2 sm:gap-3 md:gap-4 justify-center items-center px-4"
           >
-            <Link href="/program">
+            <Link href="/program" className="flex-1 sm:flex-none max-w-[200px] sm:max-w-none">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="btn-primary text-lg px-10 py-5"
+                className="btn-primary text-sm sm:text-base md:text-lg px-4 sm:px-6 md:px-10 py-3 sm:py-4 md:py-5 w-full"
               >
                 Programează-te acum
               </motion.button>
             </Link>
-            <Link href="/despre-noi">
+            <Link href="/despre-noi" className="flex-1 sm:flex-none max-w-[200px] sm:max-w-none">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="btn-secondary text-lg px-10 py-5"
+                className="btn-secondary text-sm sm:text-base md:text-lg px-4 sm:px-6 md:px-10 py-3 sm:py-4 md:py-5 w-full"
               >
                 Află mai mult
               </motion.button>
