@@ -50,7 +50,7 @@ export default function HeroBanner() {
             initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.3 }}
-            className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-display font-bold text-white mb-4 md:mb-6 drop-shadow-2xl leading-tight"
+            className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-display font-bold text-white mb-4 md:mb-6 drop-shadow-2xl leading-tight"
             style={{ textShadow: '2px 2px 8px rgba(0,0,0,0.5), 0 0 20px rgba(0,0,0,0.3)' }}
           >
             Transformă-te prin{' '}
@@ -60,7 +60,7 @@ export default function HeroBanner() {
             initial={{ opacity: 1, y: 0 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.3, delay: 0.1 }}
-            className="text-base sm:text-lg md:text-xl lg:text-2xl text-white mb-6 md:mb-10 max-w-3xl mx-auto leading-relaxed font-medium px-2"
+            className="text-lg sm:text-xl md:text-2xl lg:text-3xl text-white mb-6 md:mb-10 max-w-3xl mx-auto leading-relaxed font-medium px-2"
             style={{ textShadow: '2px 2px 6px rgba(0,0,0,0.6), 0 0 15px rgba(0,0,0,0.4)' }}
           >
             Studio premium de pilates în <span className="font-semibold text-orange-accent">Popești-Leordeni</span>.
@@ -71,13 +71,13 @@ export default function HeroBanner() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.4 }}
-            className="flex flex-row gap-2 sm:gap-3 md:gap-4 justify-center items-center px-4"
+            className="flex flex-row gap-2 sm:gap-3 md:gap-4 justify-center items-stretch px-4 mb-8 md:mb-12"
           >
             <Link href="/program" className="flex-1 sm:flex-none max-w-[200px] sm:max-w-none">
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="btn-primary text-sm sm:text-base md:text-lg px-4 sm:px-6 md:px-10 py-3 sm:py-4 md:py-5 w-full"
+                className="btn-primary text-sm sm:text-base md:text-lg px-4 sm:px-6 md:px-10 h-12 sm:h-14 md:h-16 w-full flex items-center justify-center"
               >
                 Programează-te acum
               </motion.button>
@@ -86,11 +86,32 @@ export default function HeroBanner() {
               <motion.button
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="btn-secondary text-sm sm:text-base md:text-lg px-4 sm:px-6 md:px-10 py-3 sm:py-4 md:py-5 w-full"
+                className="btn-secondary text-sm sm:text-base md:text-lg px-4 sm:px-6 md:px-10 h-12 sm:h-14 md:h-16 w-full flex items-center justify-center"
               >
                 Află mai mult
               </motion.button>
             </Link>
+          </motion.div>
+          
+          {/* Interesting Elements Below Buttons */}
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.6, delay: 0.6 }}
+            className="flex flex-wrap justify-center items-center gap-6 sm:gap-8 md:gap-12 px-4"
+          >
+            <div className="flex items-center gap-2 text-white/90">
+              <div className="w-2 h-2 bg-orange-accent rounded-full animate-pulse"></div>
+              <span className="text-sm sm:text-base font-medium">50+ Clienți mulțumiți</span>
+            </div>
+            <div className="hidden sm:flex items-center gap-2 text-white/90">
+              <div className="w-2 h-2 bg-orange-accent rounded-full animate-pulse"></div>
+              <span className="text-sm sm:text-base font-medium">5.0 Rating</span>
+            </div>
+            <div className="flex items-center gap-2 text-white/90">
+              <div className="w-2 h-2 bg-orange-accent rounded-full animate-pulse"></div>
+              <span className="text-sm sm:text-base font-medium">Antrenori certificați</span>
+            </div>
           </motion.div>
         </div>
       </div>
